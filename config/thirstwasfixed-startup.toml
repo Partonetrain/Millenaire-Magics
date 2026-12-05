@@ -56,6 +56,24 @@
 	#If true, any time a water potion is created (ultimately a water bottle), the stack will also have its purity set
 	#(technical note: this inject is in PotionContents#createItemStack, which other code can act on the return value of.)
 	"Enforce Water Potion Purity" = false
+	#Prevent mounts like horses from hiding thirst bar
+	"Prevent Living Vehicles Hiding Thirst Bar" = true
+	#Top offset for the thirst bar, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Thirst Bar Vehicle Top Offset" = 10
+	#Right offset for the thirst bar, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Thirst Bar Vehicle Right Offset" = 0
+	#Top offset for the vanilla mount hearts, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Vanilla Hearts Vehicle Top Offset" = -11
+	#Right offset for the vanilla mount hearts, only when riding mounts and Prevent Living Vehicles Hiding Thirst Bar = true
+	# Default: 0
+	# Range: -100 ~ 100
+	"Vanilla Hearts Vehicle Right Offset" = 0
 
 ["Ars Nouveau"]
 	#The capacity of the Ars Nouveau Potion Flask

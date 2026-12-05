@@ -1,5 +1,5 @@
 === Millénaire Custom Content Report ===
-Generated: 2026-11-23 16:01:59
+Generated: 2026-12-04 20:18:08
 Mod version: millenaire 9.1.1
 
   !! 8 problem(s) reported while loading — see 'Loading problems' below.
@@ -66,7 +66,7 @@ Mod version: millenaire 9.1.1
   language overlays 4 custom file(s) across all locales
 
 === Content validation ===
-Tiers run: S/X (326 ms), M (1198 ms)
+Tiers run: S/X (346 ms), M (958 ms)
 11 finding(s) to act on, 754 accepted or informational.
 Each line names the rule, the content it concerns, what is wrong and the fix.
 ERROR findings fail the mod's own checks; WARN ones are reported only.

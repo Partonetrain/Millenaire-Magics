@@ -3,5 +3,9 @@
     "quark.jei.hint.pathfinders_quill": "Can be used to find the biome inscribed in it. ",
 
     "block.quark.oak_ladder": "Ladder",
-    "block.quark.oak_bookshelf": "Bookshelf"
+    "block.quark.oak_bookshelf": "Bookshelf",
+
+    "entity.quark.wraith": "Lost Soul",
+    "item.quark.wraith_spawn_egg": "Lost Soul Spawn Egg",
+    "quark.jei.hint.soul_bead": "Drops from Lost Souls in Soul Sand Valleys. Will fly towards the nearest Nether Fortress when used."
 }

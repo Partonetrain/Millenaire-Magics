@@ -188,4 +188,7 @@
 
 ["FTB Chunks"]
 	#If true, you will not be allowed to claim chunks in a millage that is not controlled by you
+	#An exception to this is if the below One Of Us Exception option is enabled
 	"Disallow Claiming Village" = true
+	#If true, you will be allowed to claim chunks in uncontrolled millages if you have the One Of Us reputation with them
+	"One Of Us Exception" = true

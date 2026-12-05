@@ -31,10 +31,16 @@
     "void_blink": true,
     "tidal_jet": true
   },
-  "riderSeeThrough": "off",
+  "riderSeeThrough": "first_person",
   "wingSoundVolume": 1.0,
   "wingSoundPitch": 1.0,
   "sneakFliesDown": true,
+  "allowRiding": true,
+  "allowSaddles": true,
+  "hostileChance": 0.33,
+  "hostileTamable": true,
+  "wildDespawn": false,
+  "wanderRadius": 20,
   "_help": {
     "items": "Item lists take item ids (\"minecraft:diamond\" or just \"diamond\") and tags (\"#minecraft:meat\"). An empty list [] keeps the default.",
     "tameItems": "Items that tame a wild adult dragon, e.g. [\"diamond\", \"emerald\", \"gold_ingot\"]. Default: meat (Tide Wyrm also fish).",
@@ -45,6 +51,12 @@
     "abilities": "false switches an ability off for every dragon (riders and wild dragons, and a hybrid\u0027s blood effect).",
     "riderSeeThrough": "\"off\", \"first_person\" or \"always\": the dragon you ride is drawn see-through (only for you) so it does not block the view.",
     "wingSound": "wingSoundVolume and wingSoundPitch: 1.0 \u003d normal; a lower pitch sounds heavier.",
+    "allowRiding": "true (default): players can ride saddled dragons. false: nobody can climb on a dragon; tamed dragons still follow and fight for their owner.",
+    "allowSaddles": "true (default): a saddle can be put on a tamed dragon. false: saddles can\u0027t be put on (shears still take off a saddle that is already on).",
+    "hostileChance": "0 to 1, default 0.33: the chance that a naturally spawned wild dragon is hostile. A hostile dragon attacks players who come within about 24 blocks (not in creative, spectator or peaceful) and shows angry particles. Summoned dragons are never hostile.",
+    "hostileTamable": "true (default): a hostile dragon can be tamed with its taming item like any wild dragon and then stops being hostile. false: hostile dragons can\u0027t be tamed.",
+    "wildDespawn": "false (default): wild dragons never despawn. true: wild dragons despawn like other mobs when no player is near (at once beyond 128 blocks, now and then beyond 32). Tamed, named, leashed dragons and hatchlings never despawn.",
+    "wanderRadius": "6-64, default 20: how far a tamed dragon told to roam walks and flies from the spot where you left it. Sneak + right-click a tamed dragon switches follow -\u003e stay -\u003e roam.",
     "sneakFliesDown": "false (default): the sneak key (Left Shift) dismounts, also in the air. true: in the air the sneak key flies down and you only dismount on the ground or in water. In multiplayer set it on the server and in your own game.",
     "restart": "Changes take effect after restarting the game / server."
   }

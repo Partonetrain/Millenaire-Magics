@@ -68,6 +68,9 @@
     "options.difficulty.normal": "Normal",
     "options.difficulty.normal.info": "Normal difficulty is disabled.",
     "options.difficulty.hard": "Hard",
-    "options.difficulty.hard.info": "Modpack is locked to Hard difficulty, but mobs deal Normal damage."
+    "options.difficulty.hard.info": "Modpack is locked to Hard difficulty, but mobs deal Normal damage.",
+
+    "options.hideSplashTexts": "Nothing",
+    "options.hideSplashTexts.tooltip": "This option does nothing (Overridden by FancyMenu)"
     
 }

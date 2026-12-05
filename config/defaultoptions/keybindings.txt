@@ -71,10 +71,10 @@ key_quark.keybind.patreon_emote.dab:key.keyboard.unknown:
 key_quark.keybind.patreon_emote.jet:key.keyboard.unknown:
 key_quark.keybind.patreon_emote.exorcist:key.keyboard.unknown:
 key_quark.keybind.patreon_emote.zombie:key.keyboard.unknown:
+key_supplementaries.keybind.quiver:key.keyboard.unknown:
 key_quark.keybind.change_hotbar:key.keyboard.unknown:
 key_quark.keybind.sort_player:key.keyboard.unknown:
 key_quark.keybind.sort_container:key.keyboard.unknown:
-key_supplementaries.keybind.quiver:key.keyboard.unknown:
 key_quark.keybind.lock_rotation:key.keyboard.k:
 key_quark.keybind.narrator_readout:key.keyboard.unknown:
 key_quark.keybind.narrator_full_readout:key.keyboard.unknown:
@@ -128,11 +128,6 @@ key_key.constructionstick.undo:key.keyboard.unknown:
 key_key.constructionstick.show_previous:key.keyboard.unknown:
 key_cos.key.opencosarmorinventory:key.keyboard.unknown:
 key_key.open_convenient_screen:key.keyboard.unknown:
-key_dmr.keybind.summon_dragon:key.keyboard.enter:
-key_dmr.keybind.attack:key.keyboard.unknown:
-key_dmr.keybind.dragon_command:key.keyboard.unknown:
-key_dmr.keybind.dismount:key.keyboard.unknown:
-key_dmr.keybind.descend:key.keyboard.unknown:
 key_key.ars_nouveau.open_book:key.keyboard.c:
 key_key.ars_nouveau.selection_hud:key.keyboard.v:
 key_key.ars_nouveau.next_slot:key.keyboard.x:
@@ -159,6 +154,8 @@ key_key.dankstorage.pickup_mode:key.keyboard.o:
 key_fpsreducer.key.openGui:key.keyboard.unknown:
 key_fpsreducer.key.forceIdle:key.keyboard.pause:
 key_key.carry.desc:key.keyboard.unknown:
+key_key.skywyrms.ability:key.keyboard.r:
+key_key.skywyrms.descend:key.keyboard.x:
 key_key.ftbultimine:key.keyboard.grave.accent:
 key_ftbultimine.change_shape.next:key.keyboard.up:
 key_ftbultimine.change_shape.prev:key.keyboard.down:

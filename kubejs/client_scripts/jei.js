@@ -140,10 +140,16 @@ RecipeViewerEvents.addInformation('item', event => { //native KubeJS event
                 'Obtained by giving a pig a Golden Carrot. It might take a second to find one.'
             ])
     event.add('minecraft:bone_meal', [
-                'All plants can be bone mealed, in addition to normal crops.'
+                'All plants (aside from wild rice) can be bone mealed, in addition to normal crops.'
+            ])
+    event.add('the_beyond:prismuth', [
+                'Obtained by placing Ice or Water next to a Molten Metal block (Brittle Metal block that has been stepped on).'
             ])
 
     //tools
+    event.add('millenaire:travel_book', [
+                'Shift-right-click to open to the Travel Book section.'
+            ])
     event.add('the_beyond:ocarina', [
                 'Lets you control Trinket entities.'
             ])
@@ -173,6 +179,12 @@ RecipeViewerEvents.addInformation('item', event => { //native KubeJS event
             ])
     event.add('convenientcurioscontainer:convenient_container', [
                 'Stores up to a double-chests\' worth of curios and allows you to easily swap between them. Convenient!'
+            ])
+    event.add('the_beyond:prismograph', [
+                'Place paper in it to take snapshots. Snapshots are made by right-clicking loaded Prismographs in your hand, or alternatively, placed by shift-right-click and then right-clicked or powered by redstone.'
+            ])
+    event.add('the_beyond:memory_bank', [
+                'Stores snapshots taken with the Prismograph. You\'ll probably want to disable JEI while its menu is open (CTRL+O by default).'
             ])
     event.add('thirst:terracotta_bowl', [
             'Can only be used for drinking water.'
@@ -421,6 +433,9 @@ RecipeViewerEvents.addInformation('item', event => { //native KubeJS event
             ])
     event.add('vista:television', [
             'Requires redstone power and a Casette. Loops a short, audio-less video. Can be combined to form larger screens.\n\nDo NOT show this to a millager; their 11th century minds cannot comprehend it and they will run away from it, screaming.'
+            ])
+    event.add('vista:projector', [
+            'Projects Cassettes placed into it when powered with redstone.'
             ])
     event.add('vista:hollow_cassette', [
             'Link this to a Viewfinder by right-clicking with it, and put the linked casette into a Television to show the Viewfinder\'s perspective on the Television.'

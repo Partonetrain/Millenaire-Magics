@@ -43,16 +43,16 @@
 			input = "DOWN_KEY"
 
 [hud]
-	show_always = true
-	hide_automatically = false
-	#Allowed Values: Light, Hide
-	stamina_hud_type = "Light"
 	# Default: 0
 	# Range: -100 ~ 100
 	hud_offset_h = 0
 	# Default: 0
 	# Range: -100 ~ 100
 	hud_offset_v = -10
+	#Allowed Values: Light, Hide
+	stamina_hud_type = "Light"
+	show_always = true
+	hide_automatically = false
 	show_status_indicator = true
 
 [grappling_hook]

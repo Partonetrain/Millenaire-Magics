@@ -1,3 +1,4 @@
 {
-    "block_type.bibliocraft.shelf": "%s Quad Shelf"
+    "block_type.bibliocraft.shelf": "%s Quad Shelf",
+    "block_type.blockbox.seat": "%s Stool"
 }

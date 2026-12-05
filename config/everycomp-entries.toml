@@ -413,6 +413,13 @@
 		[entries.wood_type.vanillabackport]
 			shelf = true
 
+		[entries.wood_type.blockbox]
+			spiked_palisade = true
+			stripped_palisade = true
+			palisade = true
+			seat = true
+			stripped_spiked_palisade = true
+
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = true

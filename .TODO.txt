@@ -1,13 +1,20 @@
 0.8.3
 
+World backups recommended!!!
+
+- Completely replaced Dragon Mounts Remastered with Skywyrms by Pokato
 - Added Shockbyte sponsorship buttons to main menu and multiplayer screen; can be disabled in Options
-- Updated Cle to 2.0.9
-- Updated KotlinLangForge to 2.20.1, CosmeticArmours to 1.6.0.2, Entity Culling to 1.12.2, Universal Enchantment Info, SuperMartijn's Core Lib to 1.1.26b, CreativeCore to 2.13.55, GeckoLib to 4.9.4, Collective to 8.88, FancyMenu to 3.11.0, OBE to 1.2.13, Iris Bonk to 0.1.5, Vista to 5.6.10, Sawmill to 1.9.2, Supplementaries to 4.1.4, Amendments to 2.3.0, I Have Slept to 1.2.0, EveryCompat to 2.11.60, Curios to 9.6.0, Pet Vault to 1.8.0
-- Updated Complenentary Shaders to 5.10, Euphoria Patches to 1.11.2-r.5.10
+- Updated Cle to 2.1.0, ThirstWasFixed to 2.2.3, Train's Tweaks to 1.2.4
+- Updated Ars Nouveau to 5.14.0, Ars Elemental to 0.7.12.1
+- Updated Balm to 21.0.68, Particular to 1.6.2, Fusion to 1.3.17, Deimos Lib to 2.9, Horseman to 1.5.14, Kiwi to 15.8.9, BlockPrints to 2.4.1, OctoLib to 0.6.3.3, Curios to 9.6.1, Controlling to 19.0.7, ACI and ALI to 2.6.0, ModernFix to 5.28.0, Not Enough Glyphs to 4.6.4, Vault Timers to 1.0.5, Zeta 1.1-41, Quark to 4.1-489, to Tiny Takeover Backport to 1.8.3, KotlinLangForge to 2.20.1-k2.5.0-3.0, CosmeticArmours to 1.6.0.2, Entity Culling to 1.12.2, Universal Enchantment Info, SuperMartijn's Core Lib to 1.1.26b, CreativeCore to 2.13.57, GeckoLib to 4.9.4, Collective to 8.88, FancyMenu to 3.11.0, OBE to 1.2.16, Iris Bonk to 0.1.5, Vista to 6.0.2, Sawmill to 1.9.3, Moonlight to 3.9.2, Supplementaries to 4.1.4, Amendments to 2.3.5, I Have Slept to 1.2.0, EveryCompat to 2.11.63, Curios to 9.6.0, Pet Vault to 1.8.0, Modern Minecrats to 1.3.1
 - Added Singleplayer Jitter Fix
-- Completely replaced DMR with Skywyrms by Pokato
+- Added Leave My Bars Alone
 - Removed Followers Teleport Too as Amendments has this feature
 - Horses can now be bred with any golden food
+- Thirst overlay now stays when mounted
+- Renamed Quark's Wraith to Lost Soul
+- You can now claim millage chunks when you have One of Us reputation with that millage
+- More tips and JEI info
 
 
 (?<!Potion )Shelf
@@ -22,33 +29,34 @@
 - resourcepacks
 - shaderpacks
 
+
 - check all attributes for:
 	- wayward icon
 	- .desc lang key
-
-- remove dragon mounts
+- glyph_carian_phalanx, glyph_life_link reputations?
+- add isleweaver addon after it updates
 - add more millager quests for modded items
 - can't seem to roll soulbound in the matrix enchanter...
 - Seljuk and Inuit weapons/armors are not sellable to other cultures...
-- wayward bow stats seem broken
 - continue auditing millenaire dialogs:
 	- look for he/him/his/son/etc
 	- references to vanilla villagers
 	
-- Universal Enchantment Info does not like customized Protection enchantments and some others (43/76), investigate why
+- Universal Enchantment Info does not like customized Protection enchantments and some others (43/76) https://github.com/Suel-ki/UniversalEnchantmentInfo/issues/27
 
 - waiting on: 
+	- euphoria patches update https://github.com/jedlimlx/supplemental-patches/issues/56
 	- archwood good https://github.com/Alexthw46/ArchwoodGood
-	- BlockBox PR https://github.com/vectorwing/BlockBox/pull/32
+	- ParCool Compatibility update https://github.com/semillakan6/ParCool-CompatibilityAddon-NeoForge/issues/9
 	- Ars Elemental's heavy and light armors to get new textures
 	- malum update (huge rework!!! check what items have been removed!!!)
 		- All spirit data and reaping data needs to be redone
+	- Wayward Attributes update and integration into Cle
 	- Farmer's Delight update
 	- Brewin and Chewin update
-	- wayward attributes update
+	
 - a bunch of attributes are missing wayward icons, I PR'd a command to check for this previously 
 - some effects are missing their descriptions
-- emerald ore is generating in frozen peaks for some reason and I can't figure out why
 - Mill food effects are not shown in JustEnoughEffectDescriptions, investigate a fix.
 - nitpicks:
 	- everycomp blocks don't have fuel times
@@ -64,3 +72,4 @@ notes
 		- Byzantines: Plains, Birch Forests, Laurel Forests
 		- Inuit: All snowy and icy biomes
 		- Seljuks: Desert, Dunes, Windswept Hills, Wooded Badlands
+		- Ghanians: ???

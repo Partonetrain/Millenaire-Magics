@@ -25,3 +25,18 @@
 # Default: 0
 # Range: 0 ~ 5
 "Llama Strength Minimum" = 3
+#Max Temper of Horses, determines how easily they can be tamed. Higher values make horses more time consuming to tame on average
+#Leave as default for vanilla value
+# Default: 100
+# Range: 1 ~ 999
+"Max Horse Temper" = 100
+#Max Temper of Llamas, determines how easily they can be tamed
+#Leave as default for vanilla value
+# Default: 30
+# Range: 1 ~ 999
+"Max Llama Temper" = 30
+#If true, any item in both of the vanilla tags minecraft:horse_food and minecraft:horse_tempt_items will act like Golden Apples for tamed horses, activating Love Mode
+#Similarly, any item in both tags minecraft:llama_food and minecraft:llama_tempt_items will act like Hay Bales for tamed llamas
+#Vanilla behavior is for this tag to only cause these mobs to follow you
+#Due to hardcoded limitations, for horses, Golden Carrots and Enchanted Golden Apples will not remove their functionality when removed from this tag
+"Tempt Items Tags Causes Breeding" = true
